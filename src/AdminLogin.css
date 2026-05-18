@@ -1,0 +1,73 @@
+/* Color Palette Settings */
+:root {
+  --brand-blue-bg: #2563eb;
+  --form-dark-bg: #121214;
+  --input-dark-bg: #1a1a1e;
+  --input-border-color: #2a2a30;
+}
+
+.split-login-viewport {
+  overflow-x: hidden;
+}
+
+/* Left Brand Side Panel */
+.bg-branding-blue {
+  background-color: var(--brand-blue-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-branding-blue::before {
+  content: '';
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+  top: -25%;
+  left: -25%;
+}
+
+/* Right Content Form Panel */
+.bg-form-dark {
+  background-color: var(--form-dark-bg);
+}
+
+/* Minimal Flat Text Fields */
+.minimal-dark-input {
+  background-color: var(--input-dark-bg) !important;
+  border: 1px solid var(--input-border-color) !important;
+  color: #ffffff !important;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.minimal-dark-input:focus {
+  border-color: var(--brand-blue-bg) !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+
+.minimal-dark-input::placeholder {
+  color: #4b5563;
+}
+
+/* Flat Dark Button Layouts */
+.btn-solid-login {
+  background-color: #ffffff;
+  color: #121214;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.btn-solid-login:hover:not(:disabled) {
+  background-color: #e4e4e7;
+  color: #121214;
+  transform: translateY(-1px);
+}
+
+.btn-solid-login:active:not(:disabled) {
+  transform: translateY(0);
+}
